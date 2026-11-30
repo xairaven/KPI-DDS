@@ -4,9 +4,6 @@ Labs of the course «Проектування розподілених сист�
 
 **Author:** Kovalov Oleksandr, group ІМ-51мн
 
-> [!NOTE]
-> Work in progress.
-
 Battlefield Management System (BMS) observes drone swarms (hives) of the lecturer's
 [Hive Emulator](https://gitlab.com/kzotkin/hiveemulator). It keeps the state of every
 hive, watches the electronic warfare (EW) zones, raises alerts when a hive enters a zone
